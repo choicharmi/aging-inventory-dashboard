@@ -1,0 +1,58 @@
+﻿
+> dashboard-app@0.1.0 build
+> next build
+
+??Next.js 16.1.3 (Turbopack)
+
+  Creating an optimized production build ...
+??Compiled successfully in 18.4s
+  Running TypeScript ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/11) ...
+  Generating static pages using 7 workers (2/11) 
+  Generating static pages using 7 workers (5/11) 
+  Generating static pages using 7 workers (8/11) 
+node.exe : Failed to read CSV: Error: EN
+OENT: no such file or directory, open 'C
+:\Users\User\Desktop\5. DCM\new_product_
+analysis.csv'
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.exe" "
+C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecif 
+   ied: (Failed to read ...t_analysis.  
+  csv':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCom 
+   mandError
+ 
+    at f (C:\Users\User\Desktop\5. DCM\.
+next\server\chunks\ssr\[root-of-the-serv
+er]__17b52167._.js:1:1568)
+    at stringify (<anonymous>) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\User\\Desktop\\5. DC
+M\\new_product_analysis.csv'
+}
+??Generating static pages using 7 workers (11/11) in 1496.5ms
+  Finalizing page optimization ...
+
+Route (app)
+????/
+????/_not-found
+????/aging
+??? /api/aging
+??? /api/dashboard/summary
+??? /api/products/search
+??? /api/tiles/[tileId]
+??? /api/upload
+??? /api/upload/preview
+????/new-product
+
+
+?? (Static)   prerendered as static content
+?  (Dynamic)  server-rendered on demand
+

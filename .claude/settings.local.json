@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(/c/Users/User/AppData/Local/Programs/Python/Python314/python.exe:*)",
+      "Bash(where:*)",
+      "Bash(py:*)"
+    ]
+  }
+}
