@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "데일리 판매-재고 액션 대시보드",
+  title: "재고 Aging 관리",
   description: "대웅제약 일일 재고 및 판매 현황 모니터링 시스템",
 };
 
