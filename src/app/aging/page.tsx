@@ -365,7 +365,7 @@ function AgingPageInner() {
                 return [
                     r.유통, r.팀, r.자재, r.자재내역, r.배치,
                     r.배치생산일, r.배치만료일,
-                    r.플랜트명, r.저장위치내역,
+                    mapPlant(r.플랜트), r.저장위치내역,
                     r.agingCategory, r.가용, r.가용재고금액, r.잔여월,
                     isDisposal, dp?.qty ?? '', dp?.amt ?? '',
                     isOverstock, isDormant,
