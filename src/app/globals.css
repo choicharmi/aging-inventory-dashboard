@@ -153,3 +153,107 @@
     @apply text-xs font-semibold text-gray-400 uppercase tracking-wider;
   }
 }
+
+/* ── Aging Dashboard Responsive ─────────────────────────── */
+
+.aging-main {
+  padding: 20px 28px;
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+.aging-total-bar {
+  background: #20243a;
+  border: 1px solid #2d3154;
+  border-radius: 14px;
+  padding: 18px 24px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.aging-scorecard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.aging-disposal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.aging-filter-bar {
+  background: #20243a;
+  border: 1px solid #2d3154;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 헤더 정보 텍스트 */
+.aging-header-info {
+  font-size: 12px;
+  color: #5c6bc0;
+}
+
+/* PSI 버튼 텍스트 */
+.aging-psi-label {
+  display: inline;
+}
+
+@media (max-width: 768px) {
+  .aging-main {
+    padding: 12px 14px;
+  }
+
+  .aging-total-bar {
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  .aging-scorecard-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .aging-disposal-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+  }
+
+  .aging-filter-bar {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  /* 헤더 정보 숨김 */
+  .aging-header-info {
+    display: none;
+  }
+
+  /* PSI 버튼 텍스트 숨김 */
+  .aging-psi-label {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .aging-main {
+    padding: 8px 10px;
+  }
+
+  .aging-scorecard-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+}

@@ -410,7 +410,7 @@ function AgingPageInner() {
         <div style={{ fontFamily: "'Inter', sans-serif", fontSize: 13, background: '#0f1117', color: '#e8eaf6', minHeight: '100vh' }}>
             <AgingHeader onRefresh={loadData} lastUpdated={lastUpdated} totalRows={data?.totalCount} baseDate={data?.baseDate} />
 
-            <main style={{ padding: '20px 28px', maxWidth: 1800, margin: '0 auto' }}>
+            <main className="aging-main">
 
                 {/* 전체 재고 */}
                 {(() => {
@@ -421,10 +421,7 @@ function AgingPageInner() {
                         ? Object.values(data.summary).reduce((acc, v) => acc + v.count, 0)
                         : 0;
                     return (
-                        <div style={{
-                            background: '#20243a', border: '1px solid #2d3154', borderRadius: 14,
-                            padding: '18px 24px', marginBottom: 16, display: 'flex', alignItems: 'center', gap: 20,
-                        }}>
+                        <div className="aging-total-bar">
                             <div style={{ fontSize: 11, fontWeight: 700, color: '#5c6bc0', letterSpacing: '.6px', whiteSpace: 'nowrap' }}>전체 재고</div>
                             <div style={{ width: 1, height: 28, background: '#2d3154' }} />
                             <span style={{ fontSize: 28, fontWeight: 700, color: '#e8eaf6', lineHeight: 1 }}>
@@ -456,7 +453,7 @@ function AgingPageInner() {
                 })()}
 
                 {/* 스코어카드 */}
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 16, marginBottom: 16 }}>
+                <div className="aging-scorecard-grid">
                     {CATS.map(cat => {
                         const apiKey = CAT_API_KEY[cat];
                         const stat = data?.summary[apiKey];
@@ -520,7 +517,7 @@ function AgingPageInner() {
 
                     return (
                         <div style={{ marginBottom: 16 }}>
-                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 12, marginBottom: 10 }}>
+                            <div className="aging-disposal-grid">
                                 {DCAT.map(({ key, label, color, sub }) => {
                                     const stat = getStat(key);
                                     const isOn = disposalFilter === key;
@@ -681,11 +678,7 @@ function AgingPageInner() {
                 })()}
 
                 {/* 필터바 */}
-                <div style={{
-                    background: '#20243a', border: '1px solid #2d3154', borderRadius: 12,
-                    padding: '12px 18px', marginBottom: 14, display: 'flex', alignItems: 'center',
-                    gap: 10, flexWrap: 'wrap' as const,
-                }}>
+                <div className="aging-filter-bar">
                     {/* 분류 버튼 */}
                     <span style={{ fontSize: 11, color: '#5c6bc0', fontWeight: 700, letterSpacing: '.4px', whiteSpace: 'nowrap' }}>분류</span>
                     <div style={{ display: 'flex', gap: 5 }}>

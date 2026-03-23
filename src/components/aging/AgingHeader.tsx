@@ -36,7 +36,7 @@ export function AgingHeader({ onRefresh, lastUpdated, totalRows, baseDate }: Agi
                         <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
                         <polyline points="9 22 9 12 15 12 15 22" />
                     </svg>
-                    PSI 시뮬레이션
+                    <span className="aging-psi-label">PSI 시뮬레이션</span>
                 </a>
 
                 <div style={{ width: 1, height: 22, background: '#2d3154' }} />
@@ -57,7 +57,7 @@ export function AgingHeader({ onRefresh, lastUpdated, totalRows, baseDate }: Agi
             </div>
 
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                <span style={{ fontSize: 12, color: '#5c6bc0' }}>
+                <span className="aging-header-info">
                     {baseDate && <>기준일: {baseDate} &nbsp;|&nbsp;</>}
                     {totalRows != null && <>운영배치 {totalRows.toLocaleString('ko-KR')}개</>}
                     {lastUpdated && <> &nbsp;|&nbsp; Updated {lastUpdated}</>}
